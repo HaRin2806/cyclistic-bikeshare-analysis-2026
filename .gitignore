@@ -1,0 +1,29 @@
+# Dữ liệu thô — không commit lên GitHub (dung lượng lớn)
+data/raw/*
+!data/raw/.gitkeep
+
+# Có thể loại bỏ dữ liệu đã xử lý nếu quá lớn (tùy chọn)
+data/processed/*
+!data/processed/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+*.ipynb_checkpoints
+
+# Environment
+.env
