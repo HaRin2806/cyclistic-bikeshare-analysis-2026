@@ -26,9 +26,9 @@ Dựa trên 5.842.803 chuyến đi trong 12 tháng (3.747.264 của thành viên
 | Biểu đồ | Phát hiện chính |
 |---|---|
 | ![Weekly pattern](../visuals/rides_by_day_of_week.png) | ... |
-| ![Duration by Season](../visuals/visuals/duration_by_season.png) | ... |
-| ![Top Station](../visuals/visuals/top_station.png) | ... |
-| ![Cyclistic Bike-Share Analysis](../visuals/visuals/cyclistic_bikeshare_analysis.png) | ... |
+| ![Duration by Season](../visuals/duration_by_season.png) | ... |
+| ![Top Station](../visuals/top_station.png) | ... |
+| ![Cyclistic Bike-Share Analysis](../visuals/cyclistic_bikeshare_analysis.png) | ... |
 
 **Kết luận cuối cùng dựa trên phân tích**
 Thành viên và khách vãng lai sử dụng Cyclistic cho hai mục đích khác biệt rõ ràng: member dùng để đi lại/đi làm (chuyến ngắn ~12,1 phút, đều đặn các ngày trong tuàn, tập trung quanh khu trung tâm kinh doanh), còn casual dùng để giải trí/ du lịch (chuyến dài ~18,9 phút, tập trung cuối tuần và mùa hè, tại các điểm du lịch như Navy Pier, Millenium Park). Đây là sự khác biệt về hành vi và động cơ sử dụng, không chỉ là khác biệt về giá.
